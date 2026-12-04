@@ -1,0 +1,24 @@
+{
+  "name": "@ink/lowering-jsx",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "dependencies": {
+    "@ink/web-syntax": "git+https://github.com/siliconjungle/ink-web-syntax.git#96b40f016100b7be549ae294997e8602c2fbfca2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/siliconjungle/ink-lowering-jsx.git"
+  },
+  "homepage": "https://github.com/siliconjungle/ink-lowering-jsx#readme",
+  "bugs": {
+    "url": "https://github.com/siliconjungle/ink-lowering-jsx/issues"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

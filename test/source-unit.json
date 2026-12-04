@@ -1,0 +1,136 @@
+{
+  "format": "ink-web-source-v1",
+  "dialect": "jsx",
+  "filename": "public-example.jsx",
+  "source": "export const x=<div>Hello</div>;",
+  "source_sha256": "3c2721748a2e81b21ef86809aaa6fac6a332ef5b4f6b3fb4cce8a052169eecf7",
+  "parser": {
+    "name": "typescript",
+    "version": "6.0.3"
+  },
+  "tree": {
+    "kind": "SourceFile",
+    "start": 0,
+    "end": 32,
+    "flags": 524288,
+    "parts": [
+      {
+        "kind": "FirstStatement",
+        "start": 0,
+        "end": 32,
+        "flags": 524288,
+        "parts": [
+          {
+            "kind": "ExportKeyword",
+            "start": 0,
+            "end": 6,
+            "flags": 524288,
+            "parts": [
+              "export"
+            ]
+          },
+          " ",
+          {
+            "kind": "VariableDeclarationList",
+            "start": 7,
+            "end": 31,
+            "flags": 524290,
+            "parts": [
+              "const ",
+              {
+                "kind": "VariableDeclaration",
+                "start": 13,
+                "end": 31,
+                "flags": 524288,
+                "parts": [
+                  {
+                    "kind": "Identifier",
+                    "start": 13,
+                    "end": 14,
+                    "flags": 524288,
+                    "parts": [
+                      "x"
+                    ]
+                  },
+                  "=",
+                  {
+                    "kind": "JsxElement",
+                    "start": 15,
+                    "end": 31,
+                    "flags": 524288,
+                    "parts": [
+                      {
+                        "kind": "JsxOpeningElement",
+                        "start": 15,
+                        "end": 20,
+                        "flags": 524288,
+                        "parts": [
+                          "<",
+                          {
+                            "kind": "Identifier",
+                            "start": 16,
+                            "end": 19,
+                            "flags": 524288,
+                            "parts": [
+                              "div"
+                            ]
+                          },
+                          {
+                            "kind": "JsxAttributes",
+                            "start": 19,
+                            "end": 19,
+                            "flags": 524288,
+                            "parts": []
+                          },
+                          ">"
+                        ]
+                      },
+                      {
+                        "kind": "JsxText",
+                        "start": 20,
+                        "end": 25,
+                        "flags": 524288,
+                        "parts": [
+                          "Hello"
+                        ]
+                      },
+                      {
+                        "kind": "JsxClosingElement",
+                        "start": 25,
+                        "end": 31,
+                        "flags": 524288,
+                        "parts": [
+                          "</",
+                          {
+                            "kind": "Identifier",
+                            "start": 27,
+                            "end": 30,
+                            "flags": 524288,
+                            "parts": [
+                              "div"
+                            ]
+                          },
+                          ">"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          ";"
+        ]
+      },
+      {
+        "kind": "EndOfFileToken",
+        "start": 32,
+        "end": 32,
+        "flags": 524288,
+        "parts": []
+      }
+    ]
+  },
+  "diagnostics": [],
+  "identity": "8ea7ea125cffe3ac60fafb345a099c112125d473f8dcd17320fb42bcdfb064ed"
+}

@@ -1,0 +1,13 @@
+{
+  "format": "ink-web-public-source-export-v1",
+  "source_revision": "3ed6ddaa4ac1399c19fecc17b06f679b8a5d60ff",
+  "source_package": "@ink/lowering-jsx",
+  "source_files": {
+    "packages/lowering-jsx/index.mjs": "53715b90dd72a1a347d0d00165693d322e45cf4d61cf4ec300df4ecf62df022e",
+    "packages/lowering-jsx/storage-retention.json": "1ba5daab8b7777662f5c3abb9249976d1b823c68dbe4c3266ad614ad844d6e9e"
+  },
+  "internal_dependencies": {
+    "@ink/web-syntax": "96b40f016100b7be549ae294997e8602c2fbfca2"
+  },
+  "scope": "Declared authored package/runtime source export. Repository packaging and dependency pins are derived metadata; no frontend/source/target equivalence proof is inferred."
+}
